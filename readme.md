@@ -4,7 +4,7 @@
 
 
 
-## Purpose: Educate teams on password risk and policy design using safe, offline simulations—no live targets, no real c.
+## Purpose: Educate teams on password risk and policy design using safe, offline simulations—no live targets, don't worry about using real credentials as they wont be saved.
 
 ### What this project does
 
